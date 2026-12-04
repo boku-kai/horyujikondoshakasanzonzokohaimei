@@ -1,0 +1,24 @@
+{
+ "id": "w066",
+ "repo": "horyujikondoshakasanzonzokohaimei",
+ "repository": "https://github.com/boku-kai/horyujikondoshakasanzonzokohaimei",
+ "title": "法隆寺金堂釈迦三尊像光背銘",
+ "writer": "",
+ "script": "楷書",
+ "era": "飛鳥",
+ "country": "日本",
+ "license": {
+  "images": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Inscription_on_the_halo_of_the_statue_of_Shakyamuni_Buddha_Triad_Large.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "",
+  "credit": ""
+ }
+}
